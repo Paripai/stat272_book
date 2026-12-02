@@ -38,7 +38,9 @@ format:
       key: "q"
       color: "red"
       pointerSize: 18
-    include-after-body: pointer-button.html
+    include-after-body: 
+      - pointer-button.html
+      - pencil-only.html
 
 # Slides show R output only; the code is in the web version of the book
 execute:
